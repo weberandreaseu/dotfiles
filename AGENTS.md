@@ -67,6 +67,7 @@ The Docker test runs these validations from `test/test-dotfiles.sh`:
 - `minikube`
 - `skaffold`
 - `helm`
+- `helmfile`
 - `gradle`
 - `Docker`
 - `VS Code`
