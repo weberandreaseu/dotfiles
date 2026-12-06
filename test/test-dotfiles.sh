@@ -167,7 +167,8 @@ fi
 for entry in "kubectl:kubectl version --client" \
              "minikube:minikube version" \
              "skaffold:skaffold version" \
-             "helm:helm version"; do
+             "helm:helm version" \
+             "helmfile:helmfile version"; do
     tool="${entry%%:*}"
     version_cmd="${entry#*:}"
     if zsh -i -c "command -v $tool >/dev/null && $version_cmd >/dev/null" 2>/dev/null; then
